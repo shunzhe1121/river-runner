@@ -4,6 +4,15 @@ on:
   push:
     branches: [ main, 'ui-*', 'dev-*' ]
     tags: [ 'v*' ]
+    # A push that only touches text (README, changelog, docs, licences, sponsor links) builds and
+    # publishes nothing. Any other file in the same push still triggers the full build. Tag pushes
+    # ignore path filters, so v* releases are unaffected.
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
+      - 'LICENSE'
+      - 'licenses/**'
+      - '.github/FUNDING.yml'
   pull_request:
   workflow_dispatch:
 
