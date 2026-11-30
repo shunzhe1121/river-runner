@@ -167,8 +167,17 @@ There is no subscription, no ad and no telemetry in River Runner — the only bu
 - **⭐ Star the repo** if you want more people to find a free trainer. It costs one click and it is the whole marketing department.
 - **🐞 Open an issue** if something is wrong or missing. Reports get read and fixed; that is also how you tell whether a project is alive.
 - **🍴 Fork it** if you are building something similar. The engine is MIT — take it, the maths is the hard part.
+- **☕ Buy me a coffee** if it saved you some time. Entirely optional; it goes into evenings and AI-tool subscriptions.
 
-如果它对你有点用，一个 star 就是最便宜的支持方式。项目没有订阅、没有广告、也没有埋点。
+如果它对你有点用，一个 star 就是最便宜的支持方式。项目没有订阅、没有广告、也没有埋点。想请我喝杯咖啡的话，扫下面任意一个都行，不请也完全没关系。
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/sponsor/wechat-reward.jpg" height="200" alt="WeChat tip code"><br>微信 WeChat</td>
+    <td align="center"><img src="docs/sponsor/alipay.jpg" height="200" alt="Alipay"><br>支付宝 Alipay</td>
+    <td align="center"><a href="https://ifdian.net/a/shunzhe1121"><img src="docs/sponsor/afdian-qr.png" height="200" alt="Afdian"></a><br><a href="https://ifdian.net/a/shunzhe1121">爱发电 Afdian</a></td>
+  </tr>
+</table>
 
 ## License
 
